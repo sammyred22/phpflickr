@@ -11,7 +11,7 @@ or not), feel free to email me.
 
 Installation instructions:
 1.  Copy the files from the installation package into a folder on your
-    server.  They need to be readible by your web server.  You can put 
+    server.  They need to be readable by your web server.  You can put 
     them into an include folder defined in your php.ini file, if you 
     like, though it's not required. 
     
@@ -47,7 +47,7 @@ Installation instructions:
     
     All functions have their arguments implemented in the list order on 
     their documentation page (a link to which is included with each 
-    method in the phpFlickr clasS). The only exceptions to this are 
+    method in the phpFlickr class). The only exceptions to this are 
     photos_search(), photos_getWithoutGeodata() and 
     photos_getWithoutGeodata() which have so many optional arguments
     that it's easier for everyone if you just have to pass an 
